@@ -40,7 +40,9 @@ Open the app in your browser at the local Vite URL printed in the terminal (e.g.
 
 ## Notes
 - The app stores history only in memory (not persisted across page reloads). You can extend it to `localStorage` if needed.
-- This project uses the Clipboard API; some browsers may require a secure context (https or localhost).
 
 ## License
 MIT
+
+## Author
+-Shrey
